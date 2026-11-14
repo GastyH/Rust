@@ -1,0 +1,9 @@
+[package]
+name = "raytracing"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+hecs = "0.11.2"
+image = { version = "0.25.10", default-features = false, features = ["png"] }
+rayon = "1.12.0"
